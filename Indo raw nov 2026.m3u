@@ -753,3 +753,11 @@ http://202.150.161.117:8000/play/tvNMOVIES
 #EXTINF:0,tvOne
 #EXTVLCOPT:network-caching=1000
 http://202.150.161.117:8000/play/tvOne
+
+
+
+
+#EXTINF:-1 group-title="CANAIS GERAIS",TVRI Aceh (720p)
+https://ott-balancer.tvri.go.id/live/eds/Aceh/hls/Aceh.m3u8
+
+

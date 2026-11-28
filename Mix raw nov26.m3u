@@ -711,3 +711,145 @@ https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/canal_j/live.livx/playlist.
 TEST 21-11-2026 14:07
 
 
+
+
+
+
+#EXTINF:-1 tvg-name="TGCOM 24" group-title="it",TGCOM 24 HD
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/tgcom24/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="Mediaset Italia" group-title="it",Mediaset Italia HD
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/mediaset_italia/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="Mediaset Extra" group-title="it",Mediaset Extra HD
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/mediaset_extra/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="Rai News 24" group-title="it",Rai News 24 HD
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/rai_news_24/live.livx/playlist.m3u8
+
+----------------------------------------------------------------------------------------
+
+#EXTINF:-1 tvg-name="Rai Storia" group-title="it",Rai Storia HD
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/rai_storia/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="Rai Scuola" group-title="it",Rai Scuola HD
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/rai_scuola/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="Italia 1" group-title="it",Italia 1 HD
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/italia_1/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="Rete 4" group-title="it",Rete 4 HD
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/rete_4/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="Canale 5" group-title="it",Canale 5 HD
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/canale_5/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="Rai Yoyo" group-title="it",Rai Yoyo HD
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/rai_yoyo/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="La 7" group-title="it",La 7 HD
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/la_7/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="TV Art Live" group-title="it",TV Art Live HD
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/tv_art_live/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="Eurosport [it]" group-title="it",Eurosport [it] HD
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1_it/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="Eurosport 2 [it]" group-title="it",Eurosport 2 [it] HD
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2_it/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="BBC Four" group-title="uk",BBC Four HD
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_four/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="Channel 4" group-title="uk",Channel 4 HD
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/channel_4/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="BBC News" group-title="uk",BBC News HD
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_news/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="Bloomberg" group-title="uk",Bloomberg HD
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/bloomberg/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="CGTN News" group-title="uk",CGTN News HD
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/cgtn_news/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="NHK World Japan" group-title="uk",NHK World Japan HD
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/nhk_world_japan/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="Eurosport [uk]" group-title="uk",Eurosport [uk] HD
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1_en/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="Eurosport 2 [uk]" group-title="uk",Eurosport 2 [uk] HD
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2_en/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="FightBox" group-title="uk",FightBox HD
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/fightbox/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="Gametoon" group-title="uk",Gametoon HD
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/gametoon/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="CNBC" group-title="uk",CNBC HD
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/cnbc/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="Sky News" group-title="uk",Sky News HD
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/sky_news/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="CNN" group-title="uk",CNN HD
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/cnn/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="Comedy Central [uk]" group-title="uk",Comedy Central [uk] HD
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/comedy_central_en/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="ARTE [de]" group-title="de",ARTE [de] HD
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/arte_de/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="Deutsche Welle" group-title="de",Deutsche Welle HD
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/deutsche_welle/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="Das Erste" group-title="de",Das Erste HD
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/das_erste/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="3 Sat" group-title="de",3 Sat HD
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/3sat/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="RTL" group-title="de",RTL HD
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/rtl/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="RTLZWEI [ch]" group-title="de",RTLZWEI [ch] HD
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/rtlzwei_ch/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="Kabel Eins [de]" group-title="de",Kabel Eins SD
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/kabel_eins/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="Super RTL" group-title="de",Super RTL HD
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/superrtl/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="Pro 7" group-title="de",Pro 7 HD
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/pro_7/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="Kika" group-title="de",Kika HD
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/kika/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="ZDF" group-title="de",ZDF HD
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/zdf/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="ZDF info" group-title="de",ZDF info HD
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/zdfinfo/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="ZDF neo" group-title="de",ZDF neo HD
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/zdfneo/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="SRF info" group-title="de",SRF info HD
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/srf_info/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="Kabel 1" group-title="de",Kabel 1 HD
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/kabel_1/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="Sport 1" group-title="de",Sport 1 HD
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/sport_1/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="Comedy Central [de]" group-title="de",Comedy Central [de] HD
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/comedy_central_de/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="BVN" group-title="int",BVN HD
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/bvn/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="ORF 2 Europe" group-title="int",ORF 2 Europe HD
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/orf_2_europe/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="TVP Polonia" group-title="int",TVP Polonia HD
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/tvp_polonia/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="TV Romania International" group-title="int",TV Romania International HD
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/tv_romania_international/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="TVE" group-title="int",TVE HD
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/tve/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="CGTN [es]" group-title="int",CGTN [es] HD
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/cgtn_es/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="TRT Turk" group-title="int",TRT Turk HD
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/trt_turk/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="Freedom" group-title="int",Freedom HD
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/freedom/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="CCTV 4" group-title="int",CCTV 4 HD
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="France 24 [ar]" group-title="int",France 24 [ar] HD
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/france_24_ar/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="MBC Masr" group-title="int",MBC Masr HD
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/mbc_masr/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="Canal Algerie" group-title="int",Canal Algerie HD
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/canal_algerie/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="Al Arabiya" group-title="int",Al Arabiya HD
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/al_arabiya/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="LBC SAT" group-title="int",LBC SAT HD
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/lbc_sat/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="Al Jadeed" group-title="int",Al Jadeed HD
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/al_jadeed/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="Rotana Cinema" group-title="int",Rotana Cinema HD
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_cinema/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="Rotana Cinema" group-title=",Rotana Cinema SD
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_cinema/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="Rotana Mousica" group-title="int",Rotana Mousica HD
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_music/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="Rotana Clip" group-title="int",Rotana Clip HD
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_clip/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="Rotana Classic" group-title="int",Rotana Classic HD
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_classic/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="MTV Lebanon" group-title="int",MTV Lebanon HD
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/mtv_lebanon/live.livx/playlist.m3u8
+
+
+

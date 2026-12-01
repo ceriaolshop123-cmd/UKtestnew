@@ -37,6 +37,23 @@ http://176.65.153.4:4001/play/a08g
 http://176.65.153.4:4001/play/a08o
 
 
+#EXTM3U
+#EXTINF:-1,BBC ALBA HD
+http://176.65.153.4:4002/play/a06j
+#EXTINF:-1,BBC NEWS HD
+http://176.65.153.4:4002/play/a06i
+#EXTINF:-1,BBC One ScotHD
+http://176.65.153.4:4002/play/a06g
+#EXTINF:-1,BBC One WM HD
+http://176.65.153.4:4002/play/a06k
+#EXTINF:-1,BBC One Wal HD
+http://176.65.153.4:4002/play/a06h
+#EXTINF:-1,Faith UK
+http://176.65.153.4:4002/play/a073
+#EXTINF:-1,GEO News
+http://176.65.153.4:4002/play/a076
+#EXTINF:-1,GEO TV
+http://176.65.153.4:4002/play/a075
 
 
 

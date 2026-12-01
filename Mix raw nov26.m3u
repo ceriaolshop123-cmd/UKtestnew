@@ -853,3 +853,77 @@ https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/mtv_lebanon/live.livx/playl
 
 
 
+
+
+#EXTINF:-1,DKISS
+http://90.163.85.113:8093/stream/4/index.m3u8
+#EXTINF:-1,MEGA
+http://90.163.85.113:8093/stream/11/index.m3u8
+#EXTINF:-1,TRECE
+http://90.163.85.113:8093/stream/15/index.m3u8
+#EXTINF:-1,Energy
+http://90.163.85.113:8093/stream/18/index.m3u8
+#EXTINF:-1,Boing
+http://90.163.85.113:8093/stream/19/index.m3u8
+#EXTINF:-1,Antena 3
+http://90.163.85.113:8093/stream/20/index.m3u8
+#EXTINF:-1,laSexta
+http://90.163.85.113:8093/stream/21/index.m3u8
+#EXTINF:-1,neox
+http://90.163.85.113:8093/stream/22/index.m3u8
+#EXTINF:-1,nova
+http://90.163.85.113:8093/stream/23/index.m3u8
+#EXTINF:-1,A3Series
+http://90.163.85.113:8093/stream/24/index.m3u8
+#EXTINF:-1,BeMad tv
+http://90.163.85.113:8093/stream/25/index.m3u8
+#EXTINF:-1,Realmadrid TV HD
+http://90.163.85.113:8093/stream/26/index.m3u8
+#EXTINF:-1,TEN
+http://90.163.85.113:8093/stream/27/index.m3u8
+#EXTINF:-1,CanalSur2
+http://90.163.85.113:8093/stream/31/index.m3u8
+#EXTINF:-1,CanalSurHD
+http://90.163.85.113:8093/stream/34/index.m3u8
+#EXTINF:-1,BOM
+http://90.163.85.113:8093/stream/35/index.m3u8
+#EXTINF:-1,AndaluciaTV
+http://90.163.85.113:8093/stream/38/index.m3u8
+#EXTINF:-1,FDF
+http://90.163.85.113:8093/stream/39/index.m3u8
+#EXTINF:-1,Divinity
+http://90.163.85.113:8093/stream/40/index.m3u8
+#EXTINF:-1,Telecinco
+http://90.163.85.113:8093/stream/41/index.m3u8
+#EXTINF:-1,Cuatro
+http://90.163.85.113:8093/stream/42/index.m3u8
+#EXTINF:-1,tdp HD
+http://90.163.85.113:8093/stream/43/index.m3u8
+#EXTINF:-1,24h HD
+http://90.163.85.113:8093/stream/44/index.m3u8
+#EXTINF:-1,La 1 HD
+http://90.163.85.113:8093/stream/45/index.m3u8
+#EXTINF:-1,La 2 HD
+http://90.163.85.113:8093/stream/48/index.m3u8
+#EXTINF:-1,SQUIRREL2
+http://90.163.85.113:8093/stream/50/index.m3u8
+#EXTINF:-1,DMAX
+http://90.163.85.113:8093/stream/51/index.m3u8
+#EXTINF:-1,VEO 7
+http://90.163.85.113:8093/stream/52/index.m3u8
+#EXTINF:-1,Clan HD
+http://90.163.85.113:8093/stream/59/index.m3u8
+#EXTINF:-1,CANAL SUR MAS
+http://90.163.85.113:8093/stream/60/index.m3u8
+#EXTINF:-1,A3 UHD
+http://90.163.85.113:8093/stream/64/index.m3u8
+#EXTINF:-1,La 2 UHD
+http://90.163.85.113:8093/stream/65/index.m3u8
+#EXTINF:-1,La 1 UHD
+http://90.163.85.113:8093/stream/66/index.m3u8
+#EXTINF:-1,Telecinco UHD
+http://90.163.85.113:8093/stream/68/index.m3u8
+
+
+
+

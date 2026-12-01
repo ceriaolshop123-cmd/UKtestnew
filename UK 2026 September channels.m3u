@@ -10,6 +10,33 @@ http://176.65.153.4:4001/play/a08f
 #EXTINF:-1,sep26 CBeebies HD
 http://176.65.153.4:4001/play/a08g
 
+#EXTM3U
+#EXTINF:-1,BBC One EMidHD
+http://176.65.153.4:4001/play/a08i
+#EXTINF:-1,BBC One EastHD
+http://176.65.153.4:4001/play/a08h
+#EXTINF:-1,BBC One Lon HD
+http://176.65.153.4:4001/play/a08e
+#EXTINF:-1,BBC One NI HD
+http://176.65.153.4:4001/play/a08q
+#EXTINF:-1,BBC One NI HD
+http://176.65.153.4:4001/play/a08n
+#EXTINF:-1,BBC One SE HD
+http://176.65.153.4:4001/play/a08l
+#EXTINF:-1,BBC One Y&L HD
+http://176.65.153.4:4001/play/a08k
+#EXTINF:-1,BBC Two HD
+http://176.65.153.4:4001/play/a08m
+#EXTINF:-1,BBC Two Wal HD
+http://176.65.153.4:4001/play/a08f
+#EXTINF:-1,CBBC HD
+http://176.65.153.4:4001/play/a08p
+#EXTINF:-1,CBeebies HD
+http://176.65.153.4:4001/play/a08g
+#EXTINF:-1,ETV4
+http://176.65.153.4:4001/play/a08o
+
+
 
 
 

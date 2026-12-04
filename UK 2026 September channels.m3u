@@ -1,4 +1,67 @@
 #EXTM3U
+#EXTINF:-1 group-title="-",dec26 CNBC HD
+http://176.65.153.92:4004/play/a003
+#EXTINF:-1 group-title="-",dec26 Channel 4 HD
+http://176.65.153.92:4004/play/a005
+#EXTINF:-1 group-title="-",dec26 Food Network
+http://176.65.153.92:4004/play/a00e
+#EXTINF:-1 group-title="-",dec26 Food Netwrk+1
+http://176.65.153.92:4004/play/a00c
+#EXTINF:-1 group-title="-",dec26 Quest Red
+http://176.65.153.92:4004/play/a00a
+#EXTINF:-1 group-title="-",dec26 Quest Red+1
+http://176.65.153.92:4004/play/a00d
+#EXTINF:-1 group-title="-",dec26 STV HD
+http://176.65.153.92:4004/play/a004
+#EXTINF:-1 group-title="-",dec26 Sky Mix HD
+http://176.65.153.92:4004/play/a009
+
+
+#EXTM3U
+#EXTINF:-1 group-title="-",dec26 COLORS
+http://176.65.153.92:4005/play/a00l
+#EXTINF:-1 group-title="-",dec26 Channel 4 HD
+http://176.65.153.92:4005/play/a001
+#EXTINF:-1 group-title="-",dec26 DMAX
+http://176.65.153.92:4005/play/a007
+#EXTINF:-1 group-title="-",dec26 DMAX
+http://176.65.153.92:4005/play/a00a
+#EXTINF:-1 group-title="-",dec26 DMAX+1
+http://176.65.153.92:4005/play/a005
+#EXTINF:-1 group-title="-",dec26 E4 Extra
+http://176.65.153.92:4005/play/a003
+#EXTINF:-1 group-title="-",dec26 E4+1
+http://176.65.153.92:4005/play/a002
+#EXTINF:-1 group-title="-",dec26 Food Network
+http://176.65.153.92:4005/play/a00d
+#EXTINF:-1 group-title="-",dec26 QUEST HD
+http://176.65.153.92:4005/play/a008
+#EXTINF:-1 group-title="-",dec26 QUEST HD
+http://176.65.153.92:4005/play/a009
+#EXTINF:-1 group-title="-",dec26 QUEST+1
+http://176.65.153.92:4005/play/a00h
+#EXTINF:-1 group-title="-",dec26 Quest Red
+http://176.65.153.92:4005/play/a006
+#EXTINF:-1 group-title="-",dec26 Really
+http://176.65.153.92:4005/play/a00e
+#EXTINF:-1 group-title="-",dec26 Really
+http://176.65.153.92:4005/play/a004
+#EXTINF:-1 group-title="-",dec26 Really+1
+http://176.65.153.92:4005/play/a00f
+#EXTINF:-1 group-title="-",dec26 Star Gold
+http://176.65.153.92:4005/play/a00k
+#EXTINF:-1 group-title="-",dec26 Star Plus
+http://176.65.153.92:4005/play/a00j
+#EXTINF:-1 group-title="-",dec26 TLC
+http://176.65.153.92:4005/play/a00i
+#EXTINF:-1 group-title="-",dec26 TLC HD
+http://176.65.153.92:4005/play/a00b
+#EXTINF:-1 group-title="-",dec26 TLC+1
+http://176.65.153.92:4005/play/a00c
+
+
+
+
 #EXTINF:-1,sep26 BBC One EMidHD
 http://176.65.153.4:4001/play/a08i
 #EXTINF:-1,sep26 BBC One EastHD

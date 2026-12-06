@@ -1166,6 +1166,21 @@ http://89.45.22.5:8011/play/a001
 
 
 
+#EXTM3U
+#EXTINF:-1 group-title="-",2 VOYO
+http://89.45.22.101:8011/play/1
+#EXTINF:-1 group-title="-",2 VOYO Acasa
+http://89.45.22.101:8011/play/a002
+#EXTINF:-1 group-title="-",2 VOYO ProCinema
+http://89.45.22.101:8011/play/a001
+
+
+
+
+
+
+
+
 
 
 

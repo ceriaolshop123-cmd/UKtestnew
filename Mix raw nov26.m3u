@@ -1153,3 +1153,19 @@ http://195.184.91.188:8080/play/116/index.m3u8
 
 
 
+
+#EXTM3U
+#EXTINF:-1 group-title="-",VOYO (ada EPL)
+http://89.45.22.5:8011/play/1
+#EXTINF:-1 group-title="-",VOYO Acasa
+http://89.45.22.5:8011/play/a002
+#EXTINF:-1 group-title="-",VOYO ProCinema
+http://89.45.22.5:8011/play/a001
+
+
+
+
+
+
+
+

@@ -1342,6 +1342,187 @@ http://195.184.91.188:8080/play/116
 
 
 
+#EXTM3U
+#EXTINF:-1,Service01
+http://185.209.72.50:80/stream/19/index.m3u8
+#EXTINF:-1,Sky Cinema Comedy FHD
+http://66.163.116.47:80/stream/1/index.m3u8
+#EXTINF:-1,DeAKids HD
+http://66.163.116.47:80/stream/5/index.m3u8
+#EXTINF:-1,Sky Sport MotoGP FHD
+http://66.163.116.47:80/stream/10/index.m3u8
+#EXTINF:-1,Sky Sport 258 FHD
+http://66.163.116.47:80/stream/16/index.m3u8
+#EXTINF:-1,Sky Sport Golf SD
+http://66.163.116.47:80/stream/21/index.m3u8
+#EXTINF:-1,Sky Nature FHD
+http://66.163.116.47:80/stream/22/index.m3u8
+#EXTINF:-1,Comedy Central HD
+http://66.163.116.47:80/stream/26/index.m3u8
+#EXTINF:-1,Sky Sport 251 HD
+http://66.163.116.47:80/stream/35/index.m3u8
+#EXTINF:-1,Sky Sport 251 SD
+http://66.163.116.47:80/stream/36/index.m3u8
+#EXTINF:-1,Sky Uno FHD
+http://66.163.116.47:80/stream/37/index.m3u8
+#EXTINF:-1,Sky Uno HD
+http://66.163.116.47:80/stream/38/index.m3u8
+#EXTINF:-1,Sky Uno SD
+http://66.163.116.47:80/stream/39/index.m3u8
+#EXTINF:-1,Sky Cinema Collection FHD
+http://66.163.116.47:80/stream/40/index.m3u8
+#EXTINF:-1,Sky Cinema Collection HD
+http://66.163.116.47:80/stream/41/index.m3u8
+#EXTINF:-1,Sky Cinema Collection SD
+http://66.163.116.47:80/stream/42/index.m3u8
+#EXTINF:-1,Nickjr FHD
+http://66.163.116.47:80/stream/43/index.m3u8
+#EXTINF:-1,Nickjr HD
+http://66.163.116.47:80/stream/44/index.m3u8
+#EXTINF:-1,Nickjr SD
+http://66.163.116.47:80/stream/45/index.m3u8
+#EXTINF:-1,Sky Sport 257 FHD
+http://66.163.116.47:80/stream/46/index.m3u8
+#EXTINF:-1,Sky Arte HD
+http://66.163.116.47:80/stream/50/index.m3u8
+#EXTINF:-1,History FHD
+http://66.163.116.47:80/stream/52/index.m3u8
+#EXTINF:-1,Sky Documentaries FHD
+http://66.163.116.47:80/stream/55/index.m3u8
+#EXTINF:-1,Sky Documentaries HD
+http://66.163.116.47:80/stream/56/index.m3u8
+#EXTINF:-1,Sky Documentaries SD
+http://66.163.116.47:80/stream/57/index.m3u8
+#EXTINF:-1,Sky Sport NBA FHD
+http://66.163.116.47:80/stream/58/index.m3u8
+#EXTINF:-1,Sky Sport NBA HD
+http://66.163.116.47:80/stream/59/index.m3u8
+#EXTINF:-1,Sky Sport NBA SD
+http://66.163.116.47:80/stream/60/index.m3u8
+#EXTINF:-1,Sky Cinema Suspense HD
+http://66.163.116.47:80/stream/62/index.m3u8
+#EXTINF:-1,Cartoon Network FHD
+http://66.163.116.47:80/stream/64/index.m3u8
+#EXTINF:-1,Cartoon Network HD
+http://66.163.116.47:80/stream/65/index.m3u8
+#EXTINF:-1,Sky Sport Mix SD
+http://66.163.116.47:80/stream/69/index.m3u8
+#EXTINF:-1,Sky Atlantic SD
+http://66.163.116.47:80/stream/72/index.m3u8
+#EXTINF:-1,Nickelodeon FHD
+http://66.163.116.47:80/stream/76/index.m3u8
+#EXTINF:-1,Nickelodeon HD
+http://66.163.116.47:80/stream/77/index.m3u8
+#EXTINF:-1,Nickelodeon SD
+http://66.163.116.47:80/stream/78/index.m3u8
+#EXTINF:-1,Sky Crime FHD
+http://66.163.116.47:80/stream/79/index.m3u8
+#EXTINF:-1,Sky Crime HD
+http://66.163.116.47:80/stream/80/index.m3u8
+#EXTINF:-1,Sky Crime SD
+http://66.163.116.47:80/stream/81/index.m3u8
+#EXTINF:-1,Sky Cinema Action FHD
+http://66.163.116.47:80/stream/82/index.m3u8
+#EXTINF:-1,Sky Cinema Action HD
+http://66.163.116.47:80/stream/83/index.m3u8
+#EXTINF:-1,Sky Cinema Action SD
+http://66.163.116.47:80/stream/84/index.m3u8
+#EXTINF:-1,Sky Cinema Family FHD
+http://66.163.116.47:80/stream/85/index.m3u8
+#EXTINF:-1,Sky Cinema Family HD
+http://66.163.116.47:80/stream/86/index.m3u8
+#EXTINF:-1,Sky Cinema Family SD
+http://66.163.116.47:80/stream/87/index.m3u8
+#EXTINF:-1,Sky Cinema Drama FHD
+http://66.163.116.47:80/stream/88/index.m3u8
+#EXTINF:-1,Sky Cinema Drama HD
+http://66.163.116.47:80/stream/89/index.m3u8
+#EXTINF:-1,Sky Cinema Drama SD
+http://66.163.116.47:80/stream/90/index.m3u8
+#EXTINF:-1,Sky Sport Max FHD
+http://66.163.116.47:80/stream/91/index.m3u8
+#EXTINF:-1,Sky Sport 252 FHD
+http://66.163.116.47:80/stream/94/index.m3u8
+#EXTINF:-1,Sky Sport 252 HD
+http://66.163.116.47:80/stream/95/index.m3u8
+#EXTINF:-1,Sky Sport 252 SD
+http://66.163.116.47:80/stream/96/index.m3u8
+#EXTINF:-1,Sky Sport 253 FHD
+http://66.163.116.47:80/stream/97/index.m3u8
+#EXTINF:-1,Sky Sport 253 HD
+http://66.163.116.47:80/stream/98/index.m3u8
+#EXTINF:-1,Sky Sport 253 SD
+http://66.163.116.47:80/stream/99/index.m3u8
+#EXTINF:-1,Sky Investigation FHD
+http://66.163.116.47:80/stream/100/index.m3u8
+#EXTINF:-1,Sky Investigation HD
+http://66.163.116.47:80/stream/101/index.m3u8
+#EXTINF:-1,Sky Investigation SD
+http://66.163.116.47:80/stream/102/index.m3u8
+#EXTINF:-1,Sky Cinema Romance FHD
+http://66.163.116.47:80/stream/103/index.m3u8
+#EXTINF:-1,Sky Cinema Romance HD
+http://66.163.116.47:80/stream/104/index.m3u8
+#EXTINF:-1,Sky Cinema Romance SD
+http://66.163.116.47:80/stream/105/index.m3u8
+#EXTINF:-1,Sky Serie FHD
+http://66.163.116.47:80/stream/106/index.m3u8
+#EXTINF:-1,Sky Serie HD
+http://66.163.116.47:80/stream/107/index.m3u8
+#EXTINF:-1,Sky Cinema Uno FHD
+http://66.163.116.47:80/stream/109/index.m3u8
+#EXTINF:-1,Sky Collection FHD
+http://66.163.116.47:80/stream/112/index.m3u8
+#EXTINF:-1,MTV FHD
+http://66.163.116.47:80/stream/115/index.m3u8
+#EXTINF:-1,MTV HD
+http://66.163.116.47:80/stream/116/index.m3u8
+#EXTINF:-1,Sky Cinema Due FHD
+http://66.163.116.47:80/stream/118/index.m3u8
+#EXTINF:-1,Sky Cinema Due SD
+http://66.163.116.47:80/stream/120/index.m3u8
+#EXTINF:-1,Sky Sport 24 FHD
+http://66.163.116.47:80/stream/121/index.m3u8
+#EXTINF:-1,Sky Sport 24 HD
+http://66.163.116.47:80/stream/122/index.m3u8
+#EXTINF:-1,Sky Sport 24 SD
+http://66.163.116.47:80/stream/123/index.m3u8
+#EXTINF:-1,Sky Sport Tennis HD
+http://66.163.116.47:80/stream/125/index.m3u8
+#EXTINF:-1,Sky Sport Tennis SD
+http://66.163.116.47:80/stream/126/index.m3u8
+#EXTINF:-1,Sky Sport Legend FHD
+http://66.163.116.47:80/stream/127/index.m3u8
+#EXTINF:-1,Sky Sport Legend HD
+http://66.163.116.47:80/stream/128/index.m3u8
+#EXTINF:-1,Sky Sport Legend SD
+http://66.163.116.47:80/stream/129/index.m3u8
+#EXTINF:-1,Sky Sport 254 FHD
+http://66.163.116.47:80/stream/130/index.m3u8
+#EXTINF:-1,Sky Sport 254 HD
+http://66.163.116.47:80/stream/131/index.m3u8
+#EXTINF:-1,Sky Sport 255 FHD
+http://66.163.116.47:80/stream/133/index.m3u8
+#EXTINF:-1,Sky Sport 255 HD
+http://66.163.116.47:80/stream/134/index.m3u8
+#EXTINF:-1,Sky Sport 255 SD
+http://66.163.116.47:80/stream/135/index.m3u8
+#EXTINF:-1,Sky Sport 259 FHD
+http://66.163.116.47:80/stream/136/index.m3u8
+#EXTINF:-1,Sky Sport 259 HD
+http://66.163.116.47:80/stream/137/index.m3u8
+#EXTINF:-1,Sky Sport Calcio HD
+http://66.163.116.47:80/stream/143/index.m3u8
+#EXTINF:-1,Sky Sport F1 HD
+http://66.163.116.47:80/stream/146/index.m3u8
+#EXTINF:-1,Sky UnoPlus FHD
+http://66.163.116.47:80/stream/148/index.m3u8
+#EXTINF:-1,Sky UnoPlus HD
+http://66.163.116.47:80/stream/149/index.m3u8
+#EXTINF:-1,Sky UnoPlus SD
+http://66.163.116.47:80/stream/150/index.m3u8
+
+
 
 
 

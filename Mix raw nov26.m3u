@@ -1526,4 +1526,17 @@ http://66.163.116.47:80/stream/150/index.m3u8
 
 
 
+#EXTINF:0,BBC ONE
+https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_one/live.livx/playlist.m3u8
+#EXTINF:0,BBC TWO
+https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_two/live.livx/playlist.m3u8
+#EXTINF:0,BBC THREE
+https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_three/live.livx/playlist.m3u8
+#EXTINF:0,BBC FOUR
+https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_four/live.livx/playlist.m3u8
+
+
+
+
+
 

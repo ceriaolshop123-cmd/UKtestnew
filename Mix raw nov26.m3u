@@ -1969,6 +1969,37 @@ http://176.65.153.44:8047/play/a075
 
 
 
+#EXTM3U
+#EXTINF:-1,6ter
+http://176.65.153.56:8047/play/a084
+#EXTINF:-1,Arte
+http://176.65.153.56:8047/play/a082
+#EXTINF:-1,Arte.Tv
+http://176.65.153.56:8047/play/a085
+#EXTINF:-1,France 2
+http://176.65.153.56:8047/play/a07w
+#EXTINF:-1,France 3
+http://176.65.153.56:8047/play/a07z
+#EXTINF:-1,France 4
+http://176.65.153.56:8047/play/a07x
+#EXTINF:-1,France 5
+http://176.65.153.56:8047/play/a083
+#EXTINF:-1,LCI
+http://176.65.153.56:8047/play/a08c
+#EXTINF:-1,LCP
+http://176.65.153.56:8047/play/a08a
+#EXTINF:-1,M6
+http://176.65.153.56:8047/play/a080
+#EXTINF:-1,TF1
+http://176.65.153.56:8047/play/a086
+#EXTINF:-1,TFX
+http://176.65.153.56:8047/play/a089
+#EXTINF:-1,TMC
+http://176.65.153.56:8047/play/a088
+#EXTINF:-1,W9
+http://176.65.153.56:8047/play/a081
+#EXTINF:-1,franceinfo:
+http://176.65.153.56:8047/play/a07y
 
 
 

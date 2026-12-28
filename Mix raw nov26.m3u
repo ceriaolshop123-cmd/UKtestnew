@@ -1540,3 +1540,76 @@ https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_four/live.livx/playlist
 
 
 
+#EXTM3U
+#EXTINF:-1 group-title="-",01-BBC Earth HD
+http://203.215.180.201:8001/play/a01g
+#EXTINF:-1 group-title="-",02-BBC FIRST
+http://203.215.180.201:8001/play/a01f
+#EXTINF:-1 group-title="-",03-13 Ulica HD
+http://203.215.180.201:8001/play/a00r
+#EXTINF:-1 group-title="-",04-Golf Zone
+http://203.215.180.201:8001/play/a00p
+#EXTINF:-1 group-title="-",05-SciFi HD
+http://203.215.180.201:8001/play/a00o
+#EXTINF:-1 group-title="-",08-Animal Planet Poland HD
+http://203.215.180.201:8001/play/a00s
+#EXTINF:-1 group-title="-",09-CNNI EMEA HD
+http://203.215.180.201:8001/play/a024
+#EXTINF:-1 group-title="-",10-Eurosport 1 Poland HD
+http://203.215.180.201:8001/play/a00t
+#EXTINF:-1 group-title="-",11-Eurosport 2 Poland HD
+http://203.215.180.201:8001/play/a00u
+#EXTINF:-1 group-title="-",12-Science Poland HD
+http://203.215.180.201:8001/play/a00w
+#EXTINF:-1 group-title="-",13-ID Poland HD
+http://203.215.180.201:8001/play/a00v
+#EXTINF:-1 group-title="-",14-Turbo Xtra Poland HD
+http://203.215.180.201:8001/play/a00x
+#EXTINF:-1 group-title="-",15-Cartoon Network Poland HD
+http://203.215.180.201:8001/play/a012
+#EXTINF:-1 group-title="-",16-Cartoonito Poland HD
+http://203.215.180.201:8001/play/a011
+#EXTINF:-1 group-title="-",17-Discovery Life
+http://203.215.180.201:8001/play/a010
+#EXTINF:-1 group-title="-",18-Discovery Poland HD
+http://203.215.180.201:8001/play/a00y
+#EXTINF:-1 group-title="-",19-Giallo HD
+http://203.215.180.201:8001/play/a01i
+#EXTINF:-1 group-title="-",20-HGTV Italy HD
+http://203.215.180.201:8001/play/a01l
+#EXTINF:-1 group-title="-",21-TLC HD
+http://203.215.180.201:8001/play/a00z
+#EXTINF:-1 group-title="-",22-Nove HD
+http://203.215.180.201:8001/play/a01j
+#EXTINF:-1 group-title="-",23-HBO2 HD
+http://203.215.180.201:8001/play/a014
+#EXTINF:-1 group-title="-",24-HBO3 HD
+http://203.215.180.201:8001/play/a016
+#EXTINF:-1 group-title="-",25-National Geographic Wild HD
+http://203.215.180.201:8001/play/a015
+#EXTINF:-1 group-title="-",27-Comedy Central HD
+http://203.215.180.201:8001/play/a019
+#EXTINF:-1 group-title="-",28-Nick Jr
+http://203.215.180.201:8001/play/a017
+#EXTINF:-1 group-title="-",29-Polsat Comedy Central Extra
+http://203.215.180.201:8001/play/a01h
+#EXTINF:-1 group-title="-",31-Disney Junior
+http://203.215.180.201:8001/play/a01r
+#EXTINF:-1 group-title="-",32-Extreme Sports HD
+http://203.215.180.201:8001/play/a01p
+#EXTINF:-1 group-title="-",33-HBO HD
+http://203.215.180.201:8001/play/a01q
+#EXTINF:-1 group-title="-",34-Nat Geo People HD
+http://203.215.180.201:8001/play/a01o
+#EXTINF:-1 group-title="-",35-Cinemax HD
+http://203.215.180.201:8001/play/a01t
+#EXTINF:-1 group-title="-",36-AMC
+http://203.215.180.201:8001/play/a020
+#EXTINF:-1 group-title="-",AXN SPIN HD
+http://203.215.180.201:8001/play/a025
+#EXTINF:-1 group-title="-",test
+http://203.215.180.201:8001/play/a023
+
+
+
+
